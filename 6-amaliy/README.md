@@ -6,4 +6,3 @@
 **Guruh:** 941-24
 **Loyiha:** «Oltin Qaychi» sartaroshxonasi (Urganch)
 
-## Bog'lanish sxemasi
